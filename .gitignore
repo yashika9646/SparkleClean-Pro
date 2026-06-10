@@ -1,0 +1,16 @@
+# Dependencies
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Build files
+dist/
+client/dist/
+
+# Environment files
+.env
+client/.env
+server/.env
+
+# Logs
+*.log
